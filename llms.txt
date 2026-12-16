@@ -1,0 +1,19 @@
+# Prefy Founder OS Skills — llms.txt
+
+> Free, MIT-licensed cross-agent SKILL.md pack for founders and executives (`npx skills add Prefy-ai/founder-os-skills`). Works in Claude Code, Codex, Cursor, Gemini CLI, Windsurf, and OpenClaw. Maintained by Prefy (https://prefy.com/).
+
+## Skills
+- Morning Chief Brief: ./skills/morning-chief-brief/SKILL.md
+- Trip Prep Concierge: ./skills/trip-prep-concierge/SKILL.md
+- Meeting Dossier: ./skills/meeting-dossier/SKILL.md
+- Inbox Draft Triage: ./skills/inbox-draft-triage/SKILL.md
+- Plan vs Fact Review: ./skills/plan-vs-fact-review/SKILL.md
+- Decision Card: ./skills/decision-card/SKILL.md
+- No-Slop Executive Comms: ./skills/no-slop-exec-comms/SKILL.md
+- Weekly Ops Reset: ./skills/weekly-ops-reset/SKILL.md
+
+## Templates & Canonical Links
+- Founder Memory Starter: ./templates/MEMORY.md
+- Agent Instructions: ./AGENTS.md
+- Prefy Canonical Site: https://prefy.com/
+- Prefy Full LLM Reference: https://prefy.com/llms-full.txt
